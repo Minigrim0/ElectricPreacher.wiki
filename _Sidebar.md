@@ -1,4 +1,4 @@
-# Screen's methods
+# Screen methods
 
 ## Basic
 * [`Screen()`](about:blank)
