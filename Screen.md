@@ -3,15 +3,15 @@
 
 This class is there to handle every screen related thing, such as the creation of the window, the calculation of fps, the loading/stretching of images, the time advance,...
 
-# Screen methods
+## Screen methods
 
-## Basic
+### Basic
 * [`Screen()`](about:blank)
 * [`Screen(const Screen& screen)`](about:blank)
 * [`~Screen()`](about:blank)
 * [`Screen& operator=(const Screen& screen)`](about:blank)
 
-## Getters
+### Getters
 * [`int get_height() const`](about:blank)
 * [`int get_width() const`](about:blank)
 * [`std::string get_caption() const`](about:blank)
@@ -23,7 +23,7 @@ This class is there to handle every screen related thing, such as the creation o
 * [`SDL_Rect get_mouse_pos() const`](about:blank)
 * [`SDL_Renderer* get_renderer() const`](about:blank)
 
-## Setters
+### Setters
 * [`int set_height(int)`](about:blank)
 * [`int set_width(int)`](about:blank)
 * [`void set_background_color(SDL_Color)`](about:blank)
@@ -32,7 +32,7 @@ This class is there to handle every screen related thing, such as the creation o
 * [`void set_caption(std::string)`](about:blank)
 * [`void toggle_fps_show()`](about:blank)
 
-## Others
+### Others
 * [`int init()`](about:blank)
 * [`int build_window()`](about:blank)
 * [`SDL_Surface* load_image(std::string)`](about:blank)
