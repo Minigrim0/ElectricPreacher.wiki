@@ -4,21 +4,21 @@ set of images, divideable into smaller bits
 ## Image_set Methods
 
 ### Constructors
-* [`ImageSet()`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::ImageSet\(\);)
-* [`ImageSet(const ImageSet&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::ImageSet\(const-ImageSet&\);)
-* [`ImageSet(SDL_Texture*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::ImageSet\(SDL_Texture*\);)
-* [`~ImageSet()`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::~ImageSet\(\);)
+* [`ImageSet()`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::ImageSet\(\))
+* [`ImageSet(const ImageSet&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::ImageSet\(const-ImageSet&\))
+* [`ImageSet(SDL_Texture*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::ImageSet\(SDL_Texture*\))
+* [`~ImageSet()`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::~ImageSet\(\))
 
 ### Override
-* [`ImageSet& operator=(const ImageSet&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::ImageSet&-operator=\(const-ImageSet&\);)
+* [`ImageSet& operator=(const ImageSet&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::ImageSet&-operator=\(const-ImageSet&\))
 
 ### Getters
-* [`SDL_Texture* get_texture() const`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::get_texture\(\)-const;)
-* [`const SDL_Rect* get_sub(int, int) const`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::SDL_Rect*-get_sub\(int,-int\)-const;)
-* [`int get_width() const`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::get_width\(\)-const;)
-* [`int get_height() const`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::get_height\(\)-const;)
+* [`SDL_Texture* get_texture() const`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::get_texture\(\)-const)
+* [`const SDL_Rect* get_sub(int, int) const`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::SDL_Rect*-get_sub\(int,-int\)-const)
+* [`int get_width() const`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::get_width\(\)-const)
+* [`int get_height() const`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::get_height\(\)-const)
 
 ### Setters
 
 ### Others
-* [`int set_array()`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::set_array\(\);)
+* [`int set_array()`](https://github.com/fgrimau/fuzzy-waddle/wiki/ImageSet::set_array\(\))

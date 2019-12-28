@@ -4,9 +4,9 @@ Can be a trap or a staircase
 ## Ground_element Methods
 
 ### Constructors
-* [`GroundElement()`](https://github.com/fgrimau/fuzzy-waddle/wiki/GroundElement::GroundElement\(\);)
-* [`~GroundElement()`](https://github.com/fgrimau/fuzzy-waddle/wiki/GroundElement::~GroundElement\(\);)
+* [`GroundElement()`](https://github.com/fgrimau/fuzzy-waddle/wiki/GroundElement::GroundElement\(\))
+* [`~GroundElement()`](https://github.com/fgrimau/fuzzy-waddle/wiki/GroundElement::~GroundElement\(\))
 
 ### Others
-* [`int draw(Screen*, int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/GroundElement::draw\(Screen*,-int,-int\);)
-* [`int draw(Screen*, SDL_Rect)`](https://github.com/fgrimau/fuzzy-waddle/wiki/GroundElement::draw\(Screen*,-SDL_Rect\);)
+* [`int draw(Screen*, int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/GroundElement::draw\(Screen*,-int,-int\))
+* [`int draw(Screen*, SDL_Rect)`](https://github.com/fgrimau/fuzzy-waddle/wiki/GroundElement::draw\(Screen*,-SDL_Rect\))

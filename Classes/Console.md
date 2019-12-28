@@ -4,18 +4,18 @@ text output from the rest of the game, the drawing of itself and the updating
 ## Console Methods
 
 ###  Constructors
-* [`Console()`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::Console\(\);)
-* [`Console(TTF_Font*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::Console\(TTF_Font*\);)
-* [`Console(const Console&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::Console\(const-Console&\);)
-* [`~Console()`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::~Console\(\);)
-* [`Console& operator=(const Console&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::Console&-operator=\(const-Console&\);)
+* [`Console()`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::Console\(\))
+* [`Console(TTF_Font*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::Console\(TTF_Font*\))
+* [`Console(const Console&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::Console\(const-Console&\))
+* [`~Console()`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::~Console\(\))
+* [`Console& operator=(const Console&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::Console&-operator=\(const-Console&\))
 
 ###  Getters
 
 ###  Setters
-* [`int set_font(TTF_Font*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::set_font\(TTF_Font*\);)
+* [`int set_font(TTF_Font*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::set_font\(TTF_Font*\))
 
 ###  Others
-* [`int draw(Screen*) override`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::draw\(Screen*\)-override;)
-* [`int update(SDL_Event*, Screen*) override`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::update\(SDL_Event*,-Screen*\)-override;)
-* [`int update_layout(Screen*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::update_layout\(Screen*\);)
+* [`int draw(Screen*) override`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::draw\(Screen*\)-override)
+* [`int update(SDL_Event*, Screen*) override`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::update\(SDL_Event*,-Screen*\)-override)
+* [`int update_layout(Screen*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::update_layout\(Screen*\))

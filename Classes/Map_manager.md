@@ -6,20 +6,20 @@ A chunk is composed of three layers of "items/images", the ground, the scenery, 
 ## Map_manager Methods
 
 ### Constructors
-* [`MapManager()`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::MapManager\(\);)
-* [`MapManager(const MapManager&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::MapManager\(const-MapManager&\);)
-* [`MapManager(int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::MapManager\(int,-int\);)
-* [`MapManager(SDL_Rect)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::MapManager\(SDL_Rect\);)
-* [`~MapManager()`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::~MapManager\(\);)
+* [`MapManager()`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::MapManager\(\))
+* [`MapManager(const MapManager&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::MapManager\(const-MapManager&\))
+* [`MapManager(int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::MapManager\(int,-int\))
+* [`MapManager(SDL_Rect)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::MapManager\(SDL_Rect\))
+* [`~MapManager()`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::~MapManager\(\))
 
 ### Override
-* [`MapManager& operator=(const MapManager&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::MapManager&-operator=\(const-MapManager&\);)
+* [`MapManager& operator=(const MapManager&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::MapManager&-operator=\(const-MapManager&\))
 
 ### Getters
-* [`SDL_Rect* get_position() const`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::get_position\(\)-const;)
+* [`SDL_Rect* get_position() const`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::get_position\(\)-const)
 
 ### Setters
-* [`void set_position(SDL_Rect)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::set_position\(SDL_Rect\);)
-* [`void set_position(int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::set_position\(int,-int\);)
+* [`void set_position(SDL_Rect)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::set_position\(SDL_Rect\))
+* [`void set_position(int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapManager::set_position\(int,-int\))
 
 ### Others
