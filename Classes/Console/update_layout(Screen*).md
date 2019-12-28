@@ -1,0 +1,1 @@
+`Console::update_layout(Screen*);`

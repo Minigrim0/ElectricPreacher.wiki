@@ -1,0 +1,1 @@
+`Button::get_text_position(SDL_Surface*) const;`

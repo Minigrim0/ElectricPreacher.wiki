@@ -1,0 +1,1 @@
+`SceneryElemen::get_type() const;`

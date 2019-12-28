@@ -1,0 +1,1 @@
+`Console::set_font(TTF_Font*);`

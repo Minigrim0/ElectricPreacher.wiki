@@ -1,0 +1,1 @@
+`Screen::set_width(int);`

@@ -1,0 +1,1 @@
+`Screen::Screen& operator=(const Screen&);`
