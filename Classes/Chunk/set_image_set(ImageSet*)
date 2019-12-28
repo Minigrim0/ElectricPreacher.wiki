@@ -1,0 +1,1 @@
+`Chunk::set_image_set(ImageSet*);`

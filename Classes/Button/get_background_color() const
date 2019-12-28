@@ -1,0 +1,1 @@
+`Button::get_background_color() const;`

@@ -1,0 +1,1 @@
+`LTexture::setBlendMode(SDL_BlendMode blending);`

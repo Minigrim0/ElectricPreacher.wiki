@@ -1,0 +1,1 @@
+`LTexture::getHeight();`

@@ -1,0 +1,1 @@
+`ImageSet::get_height() const;`

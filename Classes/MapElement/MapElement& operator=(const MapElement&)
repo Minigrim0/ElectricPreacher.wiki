@@ -1,0 +1,1 @@
+`MapElement::MapElement& operator=(const MapElement&);`

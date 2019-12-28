@@ -1,0 +1,1 @@
+`LTexture::free_texture();`

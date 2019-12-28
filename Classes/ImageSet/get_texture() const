@@ -1,0 +1,1 @@
+`ImageSet::get_texture() const;`

@@ -1,0 +1,1 @@
+`Screen::get_width() const;`

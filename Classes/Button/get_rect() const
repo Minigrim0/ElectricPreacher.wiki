@@ -1,0 +1,1 @@
+`Button::get_rect() const;`

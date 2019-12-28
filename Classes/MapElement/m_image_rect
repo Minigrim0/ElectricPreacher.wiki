@@ -1,0 +1,1 @@
+`MapElement::m_image_rect;`

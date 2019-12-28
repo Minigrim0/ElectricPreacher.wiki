@@ -1,0 +1,1 @@
+`Button::get_contour_color() const;`

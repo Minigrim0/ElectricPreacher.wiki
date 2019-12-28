@@ -1,0 +1,1 @@
+`TextInput::collide(SDL_Event*) const;`
