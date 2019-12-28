@@ -1,5 +1,5 @@
 # The Text_input class
-     Handle a complete text input, drawing, handling events (such as copy/paste), and text keeping
+Handle a complete text input, drawing, handling events (such as copy/paste), and text keeping
 ## Text_input Methods
 * [`TextInput()`](about:blank)
 * [`TextInput(const TextInput&)`](about:blank)

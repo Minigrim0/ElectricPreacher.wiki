@@ -1,5 +1,5 @@
 # The Widgets class
-     Defines an abstract class for all the widgets of the game (console, button, text input, ...)
+Defines an abstract class for all the widgets of the game (console, button, text input, ...)
 ## Widgets Methods
 
 ### Constructors

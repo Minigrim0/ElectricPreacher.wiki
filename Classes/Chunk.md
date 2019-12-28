@@ -1,5 +1,5 @@
 # The Chunk class
-     Handles a 'chunk' of the map, defined by a global variable as a square of CHUNK_SIZE by CHUNK_SIZE
+Handles a 'chunk' of the map, defined by a global variable as a square of CHUNK_SIZE by CHUNK_SIZE
 ## Chunk Methods
 
 ### Constructors

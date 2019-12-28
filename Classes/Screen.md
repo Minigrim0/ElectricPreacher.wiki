@@ -1,6 +1,6 @@
 # The Screen class
-     Handle all the screen/window related things, such as creating it,
-        naming it, loading images, rendering text, setting fullscreen, ...
+Handle all the screen/window related things, such as creating it,
+naming it, loading images, rendering text, setting fullscreen, ...
 ## Screen Methods
 
 ### Constructors

@@ -1,5 +1,5 @@
 # The Map_element class
-     A 'Super' class, defining the base for each element of the map (Ground, wall, ...)
+A 'Super' class, defining the base for each element of the map (Ground, wall, ...)
 ## Map_element Methods
 
 ### Constructors
