@@ -7,7 +7,7 @@ Defines an element of the scenery (i.e. : a sign, a lever,...)
 * [`~SceneryElement()`](https://github.com/fgrimau/fuzzy-waddle/wiki/SceneryElemen::~SceneryElement\(\);)
 
 ### Getters
-* [`int get_type() const`](https://github.com/fgrimau/fuzzy-waddle/wiki/SceneryElemen::get_type\(\)%20const;)
+* [`int get_type() const`](https://github.com/fgrimau/fuzzy-waddle/wiki/SceneryElemen::get_type\(\)-const;)
 
 ### Setters
 * [`void set_type(int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/SceneryElemen::set_type\(int\);)
