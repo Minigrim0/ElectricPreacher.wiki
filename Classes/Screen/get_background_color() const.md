@@ -1,1 +1,0 @@
-`Screen::get_background_color() const;`

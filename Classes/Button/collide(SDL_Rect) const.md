@@ -1,1 +1,0 @@
-`Button::collide(SDL_Rect) const;`

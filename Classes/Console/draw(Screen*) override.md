@@ -1,1 +1,0 @@
-`Console::draw(Screen*) override;`

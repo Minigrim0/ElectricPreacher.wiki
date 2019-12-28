@@ -1,1 +1,0 @@
-`SceneryElemen::set_type(int);`

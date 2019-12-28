@@ -1,1 +1,0 @@
-`Screen::set_background_color(SDL_Color);`

@@ -1,1 +1,0 @@
-`MapManager::MapManager(SDL_Rect);`

@@ -1,1 +1,0 @@
-`Button::set_background_color(int, int, int);`

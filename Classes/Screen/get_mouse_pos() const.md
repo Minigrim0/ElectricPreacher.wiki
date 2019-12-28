@@ -1,1 +1,0 @@
-`Screen::get_mouse_pos() const;`

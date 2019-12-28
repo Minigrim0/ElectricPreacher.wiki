@@ -1,1 +1,0 @@
-`MapElement::draw(Screen*, SDL_Rect);`

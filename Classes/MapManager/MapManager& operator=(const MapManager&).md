@@ -1,1 +1,0 @@
-`MapManager::MapManager& operator=(const MapManager&);`

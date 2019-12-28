@@ -1,1 +1,0 @@
-`TextInput::update_image(Screen*, TTF_Font*);`

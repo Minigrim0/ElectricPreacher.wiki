@@ -1,1 +1,0 @@
-`Widget::draw(Screen*) = 0;`

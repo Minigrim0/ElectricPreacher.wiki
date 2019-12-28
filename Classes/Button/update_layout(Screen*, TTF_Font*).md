@@ -1,1 +1,0 @@
-`Button::update_layout(Screen*, TTF_Font*);`

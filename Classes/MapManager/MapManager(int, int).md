@@ -1,1 +1,0 @@
-`MapManager::MapManager(int, int);`

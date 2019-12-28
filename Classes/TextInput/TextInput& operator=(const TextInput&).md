@@ -1,1 +1,0 @@
-`TextInput::TextInput& operator=(const TextInput&);`

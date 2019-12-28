@@ -1,1 +1,0 @@
-`Console::Console& operator=(const Console&);`

@@ -1,1 +1,0 @@
-`MapManager::get_position() const;`

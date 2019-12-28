@@ -1,1 +1,0 @@
-`Chunk::get_image_set() const;`

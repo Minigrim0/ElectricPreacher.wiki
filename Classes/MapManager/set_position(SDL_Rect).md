@@ -1,1 +1,0 @@
-`MapManager::set_position(SDL_Rect);`

@@ -1,1 +1,0 @@
-`Widget::update(SDL_Event*, Screen*) = 0;`
