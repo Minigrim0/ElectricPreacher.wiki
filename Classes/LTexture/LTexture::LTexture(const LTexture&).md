@@ -1,0 +1,1 @@
+`LTexture::LTexture(const LTexture&);`

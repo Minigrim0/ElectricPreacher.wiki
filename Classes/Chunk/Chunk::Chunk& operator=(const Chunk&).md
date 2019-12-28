@@ -1,0 +1,1 @@
+`Chunk::Chunk& operator=(const Chunk&);`

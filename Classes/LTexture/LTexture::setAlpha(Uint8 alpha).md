@@ -1,0 +1,1 @@
+`LTexture::setAlpha(Uint8 alpha);`

@@ -1,0 +1,1 @@
+`ImageSet::SDL_Rect* get_sub(int, int) const;`

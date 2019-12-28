@@ -1,0 +1,1 @@
+`Screen::blit(SDL_Texture*, const SDL_Rect*, SDL_Rect);`
