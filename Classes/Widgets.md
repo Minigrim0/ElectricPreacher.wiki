@@ -5,5 +5,5 @@ Defines an abstract class for all the widgets of the game (console, button, text
 ### Constructors
 
 ### Others
-* [`int draw(Screen*) = 0`](about:blank)
-* [`int update(SDL_Event*, Screen*) = 0`](about:blank)
+* [`int draw(Screen*) = 0`](https://github.com/fgrimau/fuzzy-waddle/wiki/Widget::draw(Screen*) = 0;)
+* [`int update(SDL_Event*, Screen*) = 0`](https://github.com/fgrimau/fuzzy-waddle/wiki/Widget::update(SDL_Event*, Screen*) = 0;)
