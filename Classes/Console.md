@@ -19,6 +19,3 @@ text output from the rest of the game, the drawing of itself and the updating
 * [`int draw(Screen*) override`](about:blank)
 * [`int update(SDL_Event*, Screen*) override`](about:blank)
 * [`int update_layout(Screen*)`](about:blank)
-* [`TextInput* m_input`](about:blank)
-* [`Button* m_send_button`](about:blank)
-* [`TTF_Font* m_font`](about:blank)

@@ -20,8 +20,3 @@ Handles a 'chunk' of the map, defined by a global variable as a square of CHUNK_
 * [`void set_image_set(ImageSet*)`](about:blank)
 
 ### Others
-* [`ImageSet* m_image_set`](about:blank)
-* [`SDL_Rect* m_position`](about:blank)
-* [`GroundElement*  m_layer1[CHUNK_SIZE][CHUNK_SIZE]`](about:blank)
-* [`WallElement*    m_layer2[CHUNK_SIZE][CHUNK_SIZE]`](about:blank)
-* [`SceneryElement* m_layer3[CHUNK_SIZE][CHUNK_SIZE]`](about:blank)

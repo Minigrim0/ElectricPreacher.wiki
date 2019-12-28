@@ -23,5 +23,3 @@ A chunk is composed of three layers of "items/images", the ground, the scenery, 
 * [`void set_position(int, int)`](about:blank)
 
 ### Others
-* [`SDL_Rect* m_position`](about:blank)
-* [`Chunk* m_chunk`](about:blank)

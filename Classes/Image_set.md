@@ -22,5 +22,3 @@ set of images, divideable into smaller bits
 
 ### Others
 * [`int set_array()`](about:blank)
-* [`SDL_Texture* m_tex`](about:blank)
-* [`int m_width, m_height`](about:blank)

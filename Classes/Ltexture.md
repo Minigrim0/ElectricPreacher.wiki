@@ -12,6 +12,3 @@ Temporary class handling texture managing
 * [`void render(Screen*, int x, int y, SDL_Rect* clip = NULL, double angle = 0.0, SDL_Point* center = NULL, SDL_RendererFlip flip = SDL_FLIP_NONE)`](about:blank)
 * [`int getWidth()`](about:blank)
 * [`int getHeight()`](about:blank)
-* [`SDL_Texture* m_texture`](about:blank)
-* [`int m_width`](about:blank)
-* [`int m_height`](about:blank)

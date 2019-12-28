@@ -13,4 +13,3 @@ Defines an element of the scenery (i.e. : a sign, a lever,...)
 * [`void set_type(int)`](about:blank)
 
 ### Others
-* [`int m_type`](about:blank)
