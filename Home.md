@@ -10,7 +10,6 @@ I will complete this wiki as often as possible, detailing every steps forward in
 * [Button](https://github.com/fgrimau/fuzzy-waddle/wiki/Button)
 * [Chunk](https://github.com/fgrimau/fuzzy-waddle/wiki/Chunk)
 * [Console](https://github.com/fgrimau/fuzzy-waddle/wiki/Console)
-* [Constants](https://github.com/fgrimau/fuzzy-waddle/wiki/Constants)
 * [Ground_element](https://github.com/fgrimau/fuzzy-waddle/wiki/Ground_element)
 * [Image_set](https://github.com/fgrimau/fuzzy-waddle/wiki/Image_set)
 * [Ltexture](https://github.com/fgrimau/fuzzy-waddle/wiki/Ltexture)
