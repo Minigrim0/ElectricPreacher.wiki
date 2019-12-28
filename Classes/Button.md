@@ -1,5 +1,5 @@
 # The Button class
-_no description.._
+     Defines a button and its methods (with animations, ...)
 ## Button Methods
 
 ### Constructors

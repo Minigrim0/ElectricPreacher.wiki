@@ -1,5 +1,5 @@
 # The Ltexture class
-_no description.._
+     Temporary class handling texture managing
 ## Ltexture Methods
 * [`LTexture()`](about:blank)
 * [`LTexture(const LTexture&)`](about:blank)

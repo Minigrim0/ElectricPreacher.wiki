@@ -1,5 +1,5 @@
 # The Scenery_element class
-_no description.._
+     Defines an element of the scenery (i.e. : a sign, a lever,...)
 ## Scenery_element Methods
 
 ### Constructors

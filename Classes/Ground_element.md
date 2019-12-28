@@ -1,5 +1,6 @@
 # The Ground_element class
-_no description.._
+     defines an element of the ground (grass, rock,...)
+    Can be a trap or a staircase
 ## Ground_element Methods
 
 ### Constructors

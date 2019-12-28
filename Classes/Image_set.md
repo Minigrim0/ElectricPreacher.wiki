@@ -1,5 +1,6 @@
 # The Image_set class
-_no description.._
+     Image managing trough SDL_rects. Each objets represents a 'big'
+    set of images, divideable into smaller bits
 ## Image_set Methods
 
 ### Constructors

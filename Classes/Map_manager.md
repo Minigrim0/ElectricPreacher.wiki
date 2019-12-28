@@ -1,5 +1,8 @@
 # The Map_manager class
-_no description.._
+     Contains the prototypes for the MapManager class
+## Map_manager Methods
+     Manages a "chunk" of the total map, which size is defined by CHUNK_SIZE
+    A chunk is composed of three layers of "items/images", the ground, the scenery, and the "objects"
 ## Map_manager Methods
 
 ### Constructors

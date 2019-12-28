@@ -1,9 +1,8 @@
 # The Screen class
-### what a mess
+     Handle all the screen/window related things, such as creating it,
+        naming it, loading images, rendering text, setting fullscreen, ...
+## Screen Methods
 
-This class is there to handle every screen related thing, such as the creation of the window, the calculation of fps, the loading/stretching of images, the time advance,...
-
-## Screen methods
 ### Constructors
 * [`Screen()`](about:blank)
 * [`Screen(const Screen&)`](about:blank)

@@ -1,5 +1,6 @@
 # The Console class
-_no description.._
+     Handles a complete console with text input for the user,
+    text output from the rest of the game, the drawing of itself and the updating
 ## Console Methods
 
 ###  Constructors

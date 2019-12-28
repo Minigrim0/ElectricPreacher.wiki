@@ -1,6 +1,8 @@
 # The Map_element class
-_no description.._
+     A 'Super' class, defining the base for each element of the map (Ground, wall, ...)
 ## Map_element Methods
+
+### Constructors
 * [`MapElement()`](about:blank)
 * [`MapElement(const MapElement&)`](about:blank)
 * [`~MapElement()`](about:blank)
