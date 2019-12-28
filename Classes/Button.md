@@ -28,6 +28,8 @@ Defines a button and its methods (with animations, ...)
 * [`void set_contour_color(int, int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::set_contour_color\(int,-int,-int\))
 * [`void set_size(SDL_Rect)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::set_size\(SDL_Rect\))
 * [`void set_size(int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::set_size\(int,-int\))
+* [`void move(int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::move\(int,-int\))
+* [`void resize(int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::resize\(int,-int\))
 
 ### Others
 * [`int update_layout(Screen*, TTF_Font*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::update_layout\(Screen*,-TTF_Font*\))

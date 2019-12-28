@@ -11,6 +11,7 @@ Handle a complete text input, drawing, handling events (such as copy/paste), and
 * [`bool collide(int, int) const`](https://github.com/fgrimau/fuzzy-waddle/wiki/TextInput::collide\(int,-int\)-const)
 
 ###  Setters
+* [`void set_position(int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/TextInput::set_position\(int,-int\))
 * [`void set_text_size(int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/TextInput::set_text_size\(int,-int\))
 
 ###  Others
