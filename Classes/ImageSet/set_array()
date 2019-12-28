@@ -1,1 +1,0 @@
-`ImageSet::set_array();`

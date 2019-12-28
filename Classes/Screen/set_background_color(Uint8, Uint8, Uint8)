@@ -1,1 +1,0 @@
-`Screen::set_background_color(Uint8, Uint8, Uint8);`

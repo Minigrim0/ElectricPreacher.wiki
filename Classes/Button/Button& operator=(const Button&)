@@ -1,1 +1,0 @@
-`Button::Button& operator=(const Button&);`

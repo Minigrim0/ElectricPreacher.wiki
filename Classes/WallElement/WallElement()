@@ -1,1 +1,0 @@
-`WallElement::WallElement();`

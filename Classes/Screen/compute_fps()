@@ -1,1 +1,0 @@
-`Screen::compute_fps();`

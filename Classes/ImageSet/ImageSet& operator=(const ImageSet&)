@@ -1,1 +1,0 @@
-`ImageSet::ImageSet& operator=(const ImageSet&);`

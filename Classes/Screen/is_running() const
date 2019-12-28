@@ -1,1 +1,0 @@
-`Screen::is_running() const;`

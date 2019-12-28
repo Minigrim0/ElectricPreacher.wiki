@@ -1,1 +1,0 @@
-`MapElement::get_rect() const;`

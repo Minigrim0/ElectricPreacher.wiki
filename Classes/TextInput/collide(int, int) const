@@ -1,1 +1,0 @@
-`TextInput::collide(int, int) const;`

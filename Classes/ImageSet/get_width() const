@@ -1,1 +1,0 @@
-`ImageSet::get_width() const;`

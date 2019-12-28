@@ -1,1 +1,0 @@
-`ImageSet::ImageSet(SDL_Texture*);`

@@ -1,1 +1,0 @@
-`Screen::get_key(SDL_Keycode);`

@@ -1,1 +1,0 @@
-`Screen::Screen(const Screen&);`
