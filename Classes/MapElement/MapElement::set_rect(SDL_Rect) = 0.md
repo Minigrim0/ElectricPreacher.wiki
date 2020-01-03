@@ -1,0 +1,1 @@
+`MapElement::set_rect(SDL_Rect) = 0;`

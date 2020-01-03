@@ -32,8 +32,8 @@ Defines a button and its methods (with animations, ...)
 * [`void resize(int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::resize\(int,-int\))
 
 ### Others
+* [`int draw(Screen*) override`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::draw\(Screen*\)-override)
+* [`int update(SDL_Event*, Screen*) override`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::update\(SDL_Event*,-Screen*\)-override)
 * [`int update_layout(Screen*, TTF_Font*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::update_layout\(Screen*,-TTF_Font*\))
 * [`int draw_contour(SDL_Surface*, SDL_Color)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::draw_contour\(SDL_Surface*,-SDL_Color\))
-* [`int draw(Screen*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::draw\(Screen*\))
-* [`void update(Screen*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::update\(Screen*\))
 * [`bool collide(SDL_Rect) const`](https://github.com/fgrimau/fuzzy-waddle/wiki/Button::collide\(SDL_Rect\)-const)

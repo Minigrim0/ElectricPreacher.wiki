@@ -1,0 +1,1 @@
+`Console::init_send_button();`

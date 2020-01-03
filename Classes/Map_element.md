@@ -1,26 +1,20 @@
 # The Map_element class
-A 'Super' class, defining the base for each element of the map (Ground, wall, ...)
+An abstract class, defining the base for each
+element of the map (Ground, wall, ...)
 ## Map_element Methods
 
 ### Constructors
-* [`MapElement()`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::MapElement\(\))
-* [`MapElement(const MapElement&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::MapElement\(const-MapElement&\))
 * [`~MapElement()`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::~MapElement\(\))
 
-### Operators
-* [`MapElement& operator=(const MapElement&)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::MapElement&-operator=\(const-MapElement&\))
-
 ### Getters
-* [`bool get_accessibility(int) const`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::get_accessibility\(int\)-const)
-* [`SDL_Rect get_rect() const`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::get_rect\(\)-const)
+* [`bool get_accessibility(int) const = 0`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::get_accessibility\(int\)-const-=-0)
+* [`SDL_Rect* get_rect() const = 0`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::get_rect\(\)-const-=-0)
 
 ### Setters
-* [`void set_accessibility(int, bool) const`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::set_accessibility\(int,-bool\)-const)
-* [`void set_rect(SDL_Rect)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::set_rect\(SDL_Rect\))
-* [`void set_rect(int, int, int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::set_rect\(int,-int,-int,-int\))
+* [`void set_accessibility(int, bool) = 0`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::set_accessibility\(int,-bool\)-=-0)
+* [`void set_rect(SDL_Rect) = 0`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::set_rect\(SDL_Rect\)-=-0)
+* [`void set_rect(int, int, int, int) = 0`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::set_rect\(int,-int,-int,-int\)-=-0)
 
 ### Others
-* [`int draw(Screen*, int, int)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::draw\(Screen*,-int,-int\))
-* [`int draw(Screen*, SDL_Rect)`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::draw\(Screen*,-SDL_Rect\))
-* [`SDL_Rect* m_image_rect`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::m_image_rect)
-* [`bool m_accessibility[4]`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::m_accessibility[4])
+* [`int draw(Screen*, int, int) = 0`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::draw\(Screen*,-int,-int\)-=-0)
+* [`int draw(Screen*, SDL_Rect) = 0`](https://github.com/fgrimau/fuzzy-waddle/wiki/MapElement::draw\(Screen*,-SDL_Rect\)-=-0)

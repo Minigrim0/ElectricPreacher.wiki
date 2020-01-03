@@ -1,0 +1,1 @@
+`Console::create_entry(Screen*);`

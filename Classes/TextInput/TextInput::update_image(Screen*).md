@@ -1,0 +1,1 @@
+`TextInput::update_image(Screen*);`

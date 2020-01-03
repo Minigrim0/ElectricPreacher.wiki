@@ -25,3 +25,5 @@ text output from the rest of the game, the drawing of itself and the updating
 * [`int draw(Screen*) override`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::draw\(Screen*\)-override)
 * [`int update(SDL_Event*, Screen*) override`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::update\(SDL_Event*,-Screen*\)-override)
 * [`int update_layout(Screen*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::update_layout\(Screen*\))
+* [`void init_send_button()`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::init_send_button\(\))
+* [`void create_entry(Screen*)`](https://github.com/fgrimau/fuzzy-waddle/wiki/Console::create_entry\(Screen*\))

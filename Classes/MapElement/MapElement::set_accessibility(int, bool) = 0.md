@@ -1,0 +1,1 @@
+`MapElement::set_accessibility(int, bool) = 0;`
