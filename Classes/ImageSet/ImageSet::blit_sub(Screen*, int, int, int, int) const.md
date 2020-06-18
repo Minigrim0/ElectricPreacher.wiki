@@ -1,0 +1,1 @@
+`ImageSet::blit_sub(Screen*, int, int, int, int) const;`

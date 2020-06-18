@@ -1,0 +1,1 @@
+`Notification::set_width(int);`

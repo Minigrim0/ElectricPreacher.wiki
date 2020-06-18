@@ -1,0 +1,1 @@
+`Notification::is_alive() const;`

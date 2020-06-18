@@ -1,0 +1,1 @@
+`Window::draw(Screen*);`

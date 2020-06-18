@@ -1,0 +1,1 @@
+`NotificationCenter::draw(Screen*) override;`

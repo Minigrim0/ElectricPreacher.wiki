@@ -1,0 +1,1 @@
+`Screen::get_time_elapsed() const;`

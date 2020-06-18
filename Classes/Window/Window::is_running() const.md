@@ -1,0 +1,1 @@
+`Window::is_running() const;`

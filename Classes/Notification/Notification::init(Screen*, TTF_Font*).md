@@ -1,0 +1,1 @@
+`Notification::init(Screen*, TTF_Font*);`

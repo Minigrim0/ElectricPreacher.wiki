@@ -1,0 +1,1 @@
+`Window::set_running(bool);`

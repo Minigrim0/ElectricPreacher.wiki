@@ -1,0 +1,1 @@
+`NotificationCenter::get_pos() const;`

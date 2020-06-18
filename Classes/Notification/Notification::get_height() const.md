@@ -1,0 +1,1 @@
+`Notification::get_height() const;`

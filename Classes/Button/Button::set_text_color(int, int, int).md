@@ -1,1 +1,0 @@
-`Button::set_text_color(int, int, int);`

@@ -1,0 +1,1 @@
+`NotificationCenter::update(SDL_Event*, Screen*) override;`

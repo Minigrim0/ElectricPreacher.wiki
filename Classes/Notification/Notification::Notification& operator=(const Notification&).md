@@ -1,0 +1,1 @@
+`Notification::Notification& operator=(const Notification&);`
