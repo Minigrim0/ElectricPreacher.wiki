@@ -5,7 +5,6 @@
 #### [Chunk](https://github.com/fgrimau/fuzzy-waddle/wiki/Chunk)
 #### [Console](https://github.com/fgrimau/fuzzy-waddle/wiki/Console)
 #### [Image_set](https://github.com/fgrimau/fuzzy-waddle/wiki/Image_set)
-#### [Ltexture](https://github.com/fgrimau/fuzzy-waddle/wiki/Ltexture)
 #### [Map_element](https://github.com/fgrimau/fuzzy-waddle/wiki/Map_element)
 #### [Map_manager](https://github.com/fgrimau/fuzzy-waddle/wiki/Map_manager)
 #### [Screen](https://github.com/fgrimau/fuzzy-waddle/wiki/Screen)
