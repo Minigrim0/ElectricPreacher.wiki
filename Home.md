@@ -1,4 +1,4 @@
-# Welcome to the fuzzy-waddle wiki!
+# Welcome to the ElectricPreacher wiki!
 
 Here I'm first going to try to explain some parts of the project's code that may seem a bit weird/unclear.
 
