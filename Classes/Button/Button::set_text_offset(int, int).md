@@ -1,0 +1,1 @@
+`Button::set_text_offset(int, int);`

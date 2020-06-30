@@ -1,0 +1,1 @@
+`Window::add_button(Button* newButton);`

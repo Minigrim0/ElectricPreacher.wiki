@@ -28,6 +28,7 @@ Defines a button and its methods (with animations, ...)
 * [`void set_size(SDL_Rect)`](https://github.com/fgrimau/ElectricPreacher/wiki/Button::set_size\(SDL_Rect\))
 * [`void set_size(int, int)`](https://github.com/fgrimau/ElectricPreacher/wiki/Button::set_size\(int,-int\))
 * [`void move(int, int)`](https://github.com/fgrimau/ElectricPreacher/wiki/Button::move\(int,-int\))
+* [`void set_text_offset(int, int)`](https://github.com/fgrimau/ElectricPreacher/wiki/Button::set_text_offset\(int,-int\))
 * [`void resize(int, int)`](https://github.com/fgrimau/ElectricPreacher/wiki/Button::resize\(int,-int\))
 
 ### Others

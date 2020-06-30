@@ -1,0 +1,1 @@
+`Window::update(SDL_Event* event, Screen* screen);`
